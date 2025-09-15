@@ -1,0 +1,29 @@
+body {  
+background-color:rgb(153,204,255);  
+background-image : url(bg2.jpeg); 
+background-repeat : repeat-x; 
+background-position : top center; 
+} 
+.artikel {  
+background-color: #CC6666;  
+text-align:justify; 
+} 
+.artikel h1 {  
+background-color: maroon;  
+color: #ffffff; 
+text-align:center; 
+text-transform: uppercase; 
+} 
+
+.artikel h1 sup { 
+color:#FF0; 
+text-decoration:blink; 
+text-transform: lowercase; 
+} 
+.artikel p { 
+text-indent:50px; 
+} 
+.artikel p a { 
+color:#ffffff; 
+text-decoration:none; 
+} 

@@ -1,0 +1,22 @@
+*, html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul.square {
+
+list-style-type:square;
+
+}
+
+ol.roman {
+
+list-style-type:upper-roman;
+
+}
+
+ol.alpha {
+
+list-style-type:upper-alpha;
+}

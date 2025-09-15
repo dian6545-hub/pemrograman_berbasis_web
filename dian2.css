@@ -1,0 +1,30 @@
+.artikel h1 { 
+background-color:maroon; 
+color:#ffffff; 
+text-align:center; 
+text-transform: uppercase; 
+} 
+.artikel h1 sup { 
+color:#FF0; 
+text-decoration:blink; 
+text-transform: lowercase; 
+font-style:italic; 
+}
+body { 
+font-size:100%; 
+} 
+.artikel h1 { 
+font-size:2.5em; 
+font-family:"Trebuchet MS", Arial, Helvetica, sans-serif; 
+} 
+.artikel p { 
+font-size: 0.875em; 
+font-family: "Palatino Linotype", "Book Antiqua", Palatino, 
+serif; 
+} 
+.artikel p a { 
+color: #ffffff; 
+text-decoration: none; 
+font-variant: small-caps; 
+font-weight: bold; 
+} 

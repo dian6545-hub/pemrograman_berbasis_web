@@ -1,0 +1,57 @@
+*, html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.nama {
+    background-color: #bd3a9a;
+}
+.nama h1 {
+    background-color: rgb(221, 31, 189);
+}
+
+body {
+    background-color: rgb(241, 126, 203);
+    background-image : url('PINK.jpg');
+    background-repeat : no-repeat;
+    background-position : top center;
+}
+
+.nama h1 {
+    background-color: maroon;
+    color: #ffffff;
+    text-align: center;
+}
+
+.nama h1 sup {
+    color: #FF0;
+    text-decoration: blink;
+    text-transform: lowercase;
+    font-style: italic;
+    font-weight: bold;
+}
+.nama p a {
+    color: #f8f8f8;
+    text-decoration: none;
+    font-variant: small-caps;
+}
+
+.nama {
+    text-indent: length;
+    text-indent:50 px;
+}
+
+body{
+    font-size: 100%;
+}
+
+.nama h1 {
+   font-size: 2.5em;
+   font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.nama h2 {
+   font-size: 0.875em;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
